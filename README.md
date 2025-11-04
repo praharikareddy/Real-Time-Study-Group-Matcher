@@ -1,70 +1,83 @@
-# Getting Started with Create React App
+REAL-TIME STUDY GROUP MATCHER
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+🚀 A real-time web app built using React.js & Firebase that automatically matches students into study groups based on shared subjects, days, and timings.
 
-## Available Scripts
+🧠 Project Overview
+The Real-Time Study Group Matcher helps students easily find study partners who share similar learning interests and schedules.
+It uses Firebase for authentication, data storage, and real-time group communication.
+💡 Goal: Simplify collaborative learning through smart matching and instant connection.
 
-In the project directory, you can run:
 
-### `npm start`
+🎯 Objectives
+	•	🤝 Connect students with matching study interests and timings.	
+    •	⚙️ Enable automatic group formation using matching logic.
+	•	💬 Facilitate real-time chatting and shared note-taking within groups.
+	•	🔐 Maintain secure user data using Firebase Authentication.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+🌟 Key Features
+    •	👤 User Authentication: Secure login and signup using Firebase Authentication to protect user data.
+	•	🧾 Profile Creation: Users can select their study subjects, preferred days, and available timings.
+	•	🤖 Automatic Matching System: Uses smart logic to match users with others who share similar preferences and form study groups in real-time.
+	•	🧑‍🤝‍🧑 Group Dashboard: Displays important group details like group ID, matched topic, and member names.
+	•	💬 Group Chat: Real-time chat system that allows group members to communicate instantly using Firebase Firestore.
+	•	📝 Shared Notes: A collaborative space for all group members to write, edit, and share notes related to their topic.
+	•	🕓 Group History: Keeps a record of all past groups, topics, and members for future reference.
+	•	🚪 Leave Group & Feedback: Members can leave groups when needed and share feedback to improve matching accuracy.
 
-### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+🧰 Tech Stack
+	•	💻 Frontend: Built with React.js for a responsive and dynamic user interface.
+	•	🎨 Styling: Designed using Tailwind CSS for modern and clean layouts.
+	•	🔥 Backend & Database: Powered by Firebase Firestore for real-time data updates and synchronization.
+	•	🔐 Authentication: Managed by Firebase Authentication for secure login and user management.
+	•	⚙️ Tools & IDEs: Developed using Visual Studio Code, with version control handled via Git and GitHub.
+	•	☁️ Deployment: Can be deployed seamlessly using Firebase Hosting or Vercel for fast and reliable hosting.
 
-### `npm run build`
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+⚙️ How to Run the Project
+# Clone this repository
+git clone https://github.com/your-username/Real-Time-Study-Group-Matcher.git
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+# Navigate to the folder
+cd Real-Time-Study-Group-Matcher
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+# Install dependencies
+npm install
 
-### `npm run eject`
+# Run the project
+npm start
+🌐 Open your browser and go to http://localhost:3000
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+🧩 Project Modules
+	1.	🔑 Login & Authentication
+	2.	👤 User Profile Setup
+	3.	🤝 Matching & Group Formation
+	4.	📊 Group Dashboard
+	5.	💬 Chat & Shared Notes
+	6.	📚 Group History & Feedback
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+🧾 Results
+   ✅ Real-time formation of study groups
+   ✅ Seamless in-app communication
+   ✅ Efficient data management via Firebase
+   ✅ Improved peer learning experience
 
-## Learn More
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+🚀 Future Enhancements
+	•	🎥 Integrate Jitsi / WebRTC for in-app video calls
+	•	🤖 Add AI-based topic recommendations
+	•	📈 Visualize group activity using charts
+	•	💡 Advanced clustering for more accurate matches
 
-To learn React, check out the [React documentation](https://reactjs.org/).
 
-### Code Splitting
+👩‍💻 Developed By
+Praharika Reddy
+🎓 Department of Computer Science & Engineering (AIML)
+🏫 ACE ENGINEERING COLLEGE
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
 
-### Analyzing the Bundle Size
+📬 Feedbacks and suggestions are always welcome!
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
