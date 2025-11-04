@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Real-Time-Study-Group-Matcher/static/css/main.1da8cd0a.css",
-    "main.js": "/Real-Time-Study-Group-Matcher/static/js/main.64db9f41.js",
+    "main.js": "/Real-Time-Study-Group-Matcher/static/js/main.b2e9c669.js",
     "static/js/762.8043e98a.chunk.js": "/Real-Time-Study-Group-Matcher/static/js/762.8043e98a.chunk.js",
     "static/js/239.281e0129.chunk.js": "/Real-Time-Study-Group-Matcher/static/js/239.281e0129.chunk.js",
     "static/js/977.dfb25692.chunk.js": "/Real-Time-Study-Group-Matcher/static/js/977.dfb25692.chunk.js",
@@ -9,7 +9,7 @@
     "static/media/logo1.png": "/Real-Time-Study-Group-Matcher/static/media/logo1.95aa2438dcd87364f731.png",
     "index.html": "/Real-Time-Study-Group-Matcher/index.html",
     "main.1da8cd0a.css.map": "/Real-Time-Study-Group-Matcher/static/css/main.1da8cd0a.css.map",
-    "main.64db9f41.js.map": "/Real-Time-Study-Group-Matcher/static/js/main.64db9f41.js.map",
+    "main.b2e9c669.js.map": "/Real-Time-Study-Group-Matcher/static/js/main.b2e9c669.js.map",
     "762.8043e98a.chunk.js.map": "/Real-Time-Study-Group-Matcher/static/js/762.8043e98a.chunk.js.map",
     "239.281e0129.chunk.js.map": "/Real-Time-Study-Group-Matcher/static/js/239.281e0129.chunk.js.map",
     "977.dfb25692.chunk.js.map": "/Real-Time-Study-Group-Matcher/static/js/977.dfb25692.chunk.js.map",
@@ -17,6 +17,6 @@
   },
   "entrypoints": [
     "static/css/main.1da8cd0a.css",
-    "static/js/main.64db9f41.js"
+    "static/js/main.b2e9c669.js"
   ]
 }
